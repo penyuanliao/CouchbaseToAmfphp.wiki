@@ -8,6 +8,7 @@ Bucket Type : membase
 RamQuota : 480 GB
 RamUsed : 383.78 GB
 Couchbase Version	Couchbase Server 3.0.3
+Software YCSB 0.2.0
 Node	8
 Netwrok	Intel Corporation I350 Gigabit Network Connection (rev 01)
 Switch	unknown
