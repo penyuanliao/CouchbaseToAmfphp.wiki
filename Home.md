@@ -1,5 +1,7 @@
 ##環境
 ```shell
+#System Software
+Centos 6.6
 Couchbase Server	8
 Server Hardware	CPU : Intel(R) Xeon(R) CPU E5-2690 v2 @ 3.00GHz
 Core : 62
@@ -12,6 +14,20 @@ Software YCSB 0.2.0
 Node	8
 Netwrok	Intel Corporation I350 Gigabit Network Connection (rev 01)
 Switch	unknown
+
+#Benchmark
+- YCSB : v0.2.0
+- Workloads
+	Write-heavy (50% reads, 50% write)
+	Read-only
+	Write-only
+- Parameters
+	Operation Count = 1000000
+	Record Count = 1000000
+#Couchbase
+	- v3.0.3
+
+
 ```
 
 ![](https://github.com/penyuanliao/CouchbaseToAmfphp/blob/master/Charts/Nodes-Throughput-YCSB.png)
